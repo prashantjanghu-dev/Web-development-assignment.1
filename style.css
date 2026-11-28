@@ -1,0 +1,27 @@
+ body {
+    background-color: #e0f9ef;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    text-align:center;
+}
+
+img {
+    border: 2px solid black;
+    padding: 5px;
+}
+ul, ol {
+    display: inline-block;
+    text-align: left;
+}
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+}
